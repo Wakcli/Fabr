@@ -57,7 +57,7 @@ eme_asset = { path = "../eme_asset", version = "0.20.0-dev", optional = true }
 ## used by custom_cursor
 eme_image = { path = "../eme_image", version = "0.20.0-dev", optional = true }
 ## used by custom_cursor
-wgpu-types = { version = "30", optional = true }
+wgpu-types = { version = "31", optional = true }
 ## used by custom_cursor
 bytemuck = { version = "1.5", optional = true }
 
